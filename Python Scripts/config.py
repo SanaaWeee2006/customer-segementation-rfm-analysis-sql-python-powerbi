@@ -15,6 +15,9 @@ for folder in [CLEANED_FILES, OUTPUT_FILES]:
 # Input file paths
 QUALIFYING_ORDERS_PATH = CLEANED_FILES / "qualifying_orders.csv"
 CUSTOMERS_PATH = CLEANED_FILES / "customers.csv"
+PRODUCTS_PATH = CLEANED_FILES / "products.csv"
+ORDERS_PATH = CLEANED_FILES / "orders.csv"
+ORDER_ITEMS_PATH = CLEANED_FILES / "order_items.csv"
 
 # Output file paths
 CUSTOMER_SEGMENTS = OUTPUT_FILES / "customer_segments.csv"
