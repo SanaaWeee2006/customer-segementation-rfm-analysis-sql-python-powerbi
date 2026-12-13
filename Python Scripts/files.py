@@ -8,7 +8,7 @@ def load_from_sql_server() -> tuple[pd.DataFrame, pd.DataFrame]:
     # SQL Server connection parameters
     params = urllib.parse.quote_plus(
         'DRIVER={ODBC Driver 17 for SQL Server};'
-        'SERVER=localhost\\SQLEXPRESS;'
+        'SERVER=SERVER_NAME;'
         'DATABASE=segmentation_rfmDB;'
         'Trusted_Connection=yes;'
     )
