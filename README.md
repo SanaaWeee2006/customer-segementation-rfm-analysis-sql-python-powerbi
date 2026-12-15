@@ -65,3 +65,43 @@ RFM Customer Segmentation/
 ```
 
 ---
+## Data Cleaning 
+
+- Identified and eliminated **38 duplicate `order_id`** records.
+- **Price Imputation by verifying quantity and product price:**  missing `unit_price`** instances were matched against `products.csv` using product ID lookups.
+- **Handled Inconsistencies in casing and whitespaces:** Standardized inconsistent category casing and parsed all datetime fields.
+
+## Data Preparation
+
+1. **Filtered Qualified Orders:** Prepared aggregated table with orders which are completed. Filtered out orders which are pending or cancelled (Completed (8,456 orders)).
+
+```text
+Line Net Revenue = (Quantity × Unit Price) - Discount Amount
+Order Total      = Σ(Line Net Spend) + Shipping Fee
+```
+
+2. **RFM Scoring with Deterministic Tie-Breaking:** Standard quantile binning (`pd.qcut`) breaks down when many customers share identical purchase frequencies (e.g., 1 or 2 purchases). We resolved this by applying rank-based ordering prior to binning:
+
+```python
+# Frequency Quintile Scoring with Tie Handling
+rfm['f_score'] = pd.qcut(rfm['frequency'].rank(method='first'), 5, labels=[1, 2, 3, 4, 5])
+```
+
+- **Recency (R):** Lower days → Higher score (5 = most recent).
+- **Frequency (F):** Higher orders → Higher score (5 = most frequent).
+- **Monetary (M):** Higher spend → Higher score (5 = highest spend).
+
+
+## 📊 Customer Segments 
+
+Customers were classified into 7 distinct behavioral cohorts:
+
+| Segment | Customer Count | % Total Customers | Total Revenue | % Revenue Share | Avg Order Value | Avg Recency | Avg Frequency | Avg Monetary | Median Cycle |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Loyal Customers** | 537 | 26.2% | $883,333.69| 47.04% | $235.61 | 265 days | 7.0 orders | $1644.94 | 40.5 days |
+| **Champions** | 351 | 17.1% | $661,308.73 | 35.22% | $217.17 | 31 days | 8.7 orders | $1884.07 | 41.0 days |
+| **Potential Loyalists** | 282 | 13.77% | $80,758.56 | 4.30% | $174.80 | 36 days | 1.6 orders | $286.37 | 47 days |
+| **Needs Attention** | 328 | 16.02% | $78,471.89 | 4.17% | $216.17 | 206 days | 1.1 orders | $239.24 | 66.0 days |
+| **Lost** | 267 | 13.04% | $75,584.37 | 4.02% | $199.95 | 495 days | 1.4 orders | $283.08 | 37.0 days |
+| **At Risk** | 143 | 6.98% | $71,83.12 | 3.81% | $224.009 | 220 days | 2.2 orders | $501.28 | 63.0 days |
+| **New Customers** | 139 | 6.79% | $26,300.3 | 1.40% | $189.21 | 35 days | 1.0 order | $189.21 | N/A
