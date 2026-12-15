@@ -113,10 +113,8 @@ Customers were classified into 7 distinct behavioral cohorts:
 | ![Segment Distribution](Outputs/segment_distribution.png) | ![Revenue Share](Outputs/revenue_share.png) |
 
 ### 💡 Key Findings
-1. Champions and Loyal Customers are 43.33% of customers driving 82.27% of all revenue ($1.56M of $1.89M).** Retaining this core group is paramount.
-2. **Nurturing the Future Core:**  
-   **Potential Loyalists** (283 buyers) have ordered recently (avg. 36 days) and exhibit strong initial basket sizes ($178 AOV). Converting them to a 3rd purchase represents the highest ROI opportunity.
-3. **Churn vs. Sunsetting:**  
-   **Lost Customers** have not transacted in an average of **495 days (~1.4 years)**. Rather than polluting inbox reputation with continuous blasts, these accounts should be tested with one final re-activation discount and then suppressed.
+1. Champions and Loyal Customers are **43.33%** of customers driving **82.27%** of all revenue. Retaining this core group is important.
+2. Potential Loyalists have ordered recently **(avg. 36 days)** and exhibit strong initial basket sizes ($174 AOV). Converting them to a 3rd purchase represents the increasing ROI opportunity.
+3. Lost Customers have not transacted in an average of **495 days (~1.4 years)**. Rather than continuosly meassaging these customers, these accounts should be tested with one final re-activation discount and then suppressed.
 
 ---
