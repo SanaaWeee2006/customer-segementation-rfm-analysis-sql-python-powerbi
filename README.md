@@ -119,18 +119,24 @@ Customers were classified into 7 distinct behavioral cohorts:
 
 ---
 
-## Statistical Testing & Attribution Insights
+## Statistical Insights
 
 - **Chi-Square Test of Independence:** Examined whether initial customer acquisition channel impacts ultimate segment placement.
-  - $\chi^2 \text{ test } p\text{-value} = 2.22 \times 10^{-6}$ (**Statistically Significant at $\alpha = 0.01$**)
-- **Channel Findings:**
-  - **Organic Search & Email** drive the highest conversion to **Champions** (over 57% of Champions originated here).
-  - **Paid Social** exhibits higher drop-off rates, disproportionately populating **Needs Attention** and **Lost** cohorts.
-- **Cohort Vintage Findings:**
-  - **2023 Cohort:** 62% converted into **Loyal Customers**, demonstrating high long-term retention.
-  - **2025 Cohort:** Primarily **New Customers** and **Potential Loyalists**; none appear in **Lost**, affirming data integrity.
+  - Chi-square (χ²) test: p-value = 2.22 × 10⁻⁶ (Statistically Significant at α = 0.01)
+    
+## Channel Findings
+- **Organic Search & Email** bring over 57% of Champions customers.
+- **Organic Search & Paid_social** drive the highest customer acquisition. 
+- **Paid Social** exhibits higher drop-off rates, disproportionately populating **Needs 
+
+![Acuisition Channel](Outputs/segment_by_channel.png)
 
 ---
+
+## Cohort Vintage Findings
+
+- 2023 Cohort: 62% converted into Loyal Customers, demonstrating high long-term retention.
+- 2025 Cohort: Primarily New Customers and Potential Loyalists; none appear in Lost, affirming data integrity.
 
 ## CRM Action Plan & Measurement Scorecard
 
