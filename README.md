@@ -122,7 +122,7 @@ Customers were classified into 7 distinct behavioral cohorts:
 ## Statistical Insights
 
 - **Chi-Square Test of Independence:** Examined whether initial customer acquisition channel impacts ultimate segment placement.
-  - Chi-square (χ²) test: p-value = 2.22 × 10⁻⁶ (Statistically Significant at α = 0.01)
+  - Chi-square (χ²) test: p-value = 2.044 × 10⁻⁶ (Statistically Significant at α = 0.01)
     
 ## Channel Findings
 - **Organic Search & Email** bring over 57% of Champions customers.
@@ -133,12 +133,7 @@ Customers were classified into 7 distinct behavioral cohorts:
 
 ---
 
-## Cohort Vintage Findings
-
-- 2023 Cohort: 62% converted into Loyal Customers, demonstrating high long-term retention.
-- 2025 Cohort: Primarily New Customers and Potential Loyalists; none appear in Lost, affirming data integrity.
-
-## CRM Action Plan & Measurement Scorecard
+## CRM Action Recemmendations
 
 | Segment | Strategic Priority | Recommended CRM Action | Primary Success Metric |
 | :--- | :--- | :--- | :--- |
