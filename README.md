@@ -24,34 +24,43 @@ RFM Customer Segmentation/
 │   ├── orders.csv                          
 │   ├── order_items.csv                     
 │   ├── products.csv                        
-│   └── customers.csv                         
-├── Python Scripts                                
+│   └── customers.csv
+├── Cleaned Files/                              
+│   ├── orders.csv                          
+│   ├── order_items.csv                     
+│   ├── products.csv
+│   ├── customers.csv                                                
+│   └── qualifying_orders.csv                        
+├── Python Scripts/                                
 │   ├── __init__.py                         
 │   ├── config.py                           
-│   ├── data_loader.py                      
-│   ├── rfm_engine.py                       
-│   ├── analysis.py                         
-│   └── visualization.py                    
+│   ├── files.py                      
+│   ├── rfm_analysis.py                       
+│   ├── crm_analysis.py                         
+│   └── data_visualization.py                    
+├── SQL/                                
+│   ├── 01_ddl.sql              
+│   ├── 02_table_creation.sql                 
+│   ├── 03_data_load.sql            
+│   ├── 04_data_cleaning.sql                               
+│   └── 05_aggregate_table.sql
+├── Power BI/                                
+│   ├── customer_segmentation_rfm_dashboard.pbix              
+│   ├── 1_screenshots.png                 
+│   ├── 2_screenshots.png                                                      
+│   └── 3_screenshots.png
 ├── Outputs/                                
 │   ├── customer_segments.csv               
-│   ├── segment_summary.csv                 
+│   ├── segment_summary.csv
+│   ├── overall_summary.csv       
 │   ├── segment_distribution.png           
 │   ├── revenue_share.png                   
 │   ├── rfm_heatmap.png                     
 │   ├── recency_frequency_scatter.png       
 │   ├── segment_by_channel.png             
-│   └── segment_by_signup_year.png
-├── Outputs/                                
-│   ├── customer_segments.csv               
-│   ├── segment_summary.csv                 
-│   ├── segment_distribution.png           
-│   ├── revenue_share.png                   
-│   ├── rfm_heatmap.png                     
-│   ├── recency_frequency_scatter.png       
-│   ├── segment_by_channel.png             
-│   └── segment_by_signup_year.png      
+│   └── segment_by_signup_year.png     
 ├── main.py                                
-├── customer_segmentation_&_rf_analysis.ipynb                                   
+├── customer_segmentation_rfm_analysis.ipynb                                   
 └── README.md                           
 ```
 
