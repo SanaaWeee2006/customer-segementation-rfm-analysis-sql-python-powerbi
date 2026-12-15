@@ -118,3 +118,30 @@ Customers were classified into 7 distinct behavioral cohorts:
 3. Lost Customers have not transacted in an average of **495 days (~1.4 years)**. Rather than continuosly meassaging these customers, these accounts should be tested with one final re-activation discount and then suppressed.
 
 ---
+
+## Statistical Testing & Attribution Insights
+
+- **Chi-Square Test of Independence:** Examined whether initial customer acquisition channel impacts ultimate segment placement.
+  - $\chi^2 \text{ test } p\text{-value} = 2.22 \times 10^{-6}$ (**Statistically Significant at $\alpha = 0.01$**)
+- **Channel Findings:**
+  - **Organic Search & Email** drive the highest conversion to **Champions** (over 57% of Champions originated here).
+  - **Paid Social** exhibits higher drop-off rates, disproportionately populating **Needs Attention** and **Lost** cohorts.
+- **Cohort Vintage Findings:**
+  - **2023 Cohort:** 62% converted into **Loyal Customers**, demonstrating high long-term retention.
+  - **2025 Cohort:** Primarily **New Customers** and **Potential Loyalists**; none appear in **Lost**, affirming data integrity.
+
+---
+
+## CRM Action Plan & Measurement Scorecard
+
+| Segment | Strategic Priority | Recommended CRM Action | Primary Success Metric |
+| :--- | :--- | :--- | :--- |
+| **Champions** | High Retention | VIP perks, exclusive preview access to new product lines, priority customer support | Repeat purchase rate & 90-day AOV |
+| **Loyal Customers** | Value Maximization | Multi-tier loyalty rewards, personalized category cross-sell recommendations | Customer Lifetime Value (CLV) & category expansion |
+| **Potential Loyalists** | Growth / Nurturing | Post-purchase cross-sell emails, time-sensitive incentive for 3rd purchase | Conversion rate to 3rd order within 60 days |
+| **New Customers** | Activation | 5-part onboarding welcome drip series, brand ethos intro, first-order follow-up | Second purchase rate within 30 days |
+| **At Risk** | Win-Back | Personalized "We miss you" campaign with progressive discounts (10% $\rightarrow$ 20%) | Reactivation rate (purchase within 45 days) |
+| **Needs Attention** | Re-engagement | Educational content, price drop alerts on recently viewed items, survey inquiry | Email CTR & 30-day website revisit rate |
+| **Lost** | Sunset / Cleanse | Aggressive liquidation promotion; suppress unengaged accounts after 30 days | Deliverability protection & bounce rate $< 1\%$ |
+
+---
