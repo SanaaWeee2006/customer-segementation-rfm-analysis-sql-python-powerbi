@@ -106,4 +106,17 @@ Customers were classified into 7 distinct behavioral cohorts:
 | **At Risk** | 143 | 6.98% | $71,83.12 | 3.81% | $224.009 | 220 days | 2.2 orders | $501.28 | 63.0 days |
 | **New Customers** | 139 | 6.79% | $26,300.3 | 1.40% | $189.21 | 35 days | 1.0 order | $189.21 | N/A
 
-[Customer Segment Summary](Outputs/segment_summary.csv) 
+[Customer Segment Summary](Outputs/segment_summary.csv)
+
+| Customer Distribution | Revenue Contribution |
+| :---: | :---: |
+| ![Segment Distribution](Outputs/segment_distribution.png) | ![Revenue Share](Outputs/revenue_share.png) |
+
+### 💡 Key Findings
+1. Champions and Loyal Customers are 43.33% of customers driving 82.27% of all revenue ($1.56M of $1.89M).** Retaining this core group is paramount.
+2. **Nurturing the Future Core:**  
+   **Potential Loyalists** (283 buyers) have ordered recently (avg. 36 days) and exhibit strong initial basket sizes ($178 AOV). Converting them to a 3rd purchase represents the highest ROI opportunity.
+3. **Churn vs. Sunsetting:**  
+   **Lost Customers** have not transacted in an average of **495 days (~1.4 years)**. Rather than polluting inbox reputation with continuous blasts, these accounts should be tested with one final re-activation discount and then suppressed.
+
+---
