@@ -105,3 +105,5 @@ Customers were classified into 7 distinct behavioral cohorts:
 | **Lost** | 267 | 13.04% | $75,584.37 | 4.02% | $199.95 | 495 days | 1.4 orders | $283.08 | 37.0 days |
 | **At Risk** | 143 | 6.98% | $71,83.12 | 3.81% | $224.009 | 220 days | 2.2 orders | $501.28 | 63.0 days |
 | **New Customers** | 139 | 6.79% | $26,300.3 | 1.40% | $189.21 | 35 days | 1.0 order | $189.21 | N/A
+
+[Customer Segment Summary](Outputs/segment_summary.csv) 
