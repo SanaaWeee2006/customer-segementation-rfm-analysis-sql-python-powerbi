@@ -159,8 +159,52 @@ The proposed CRM action plan is designed to address the different purchasing beh
 - VIP benefits and exclusive product previews create a feeling of recognition and encourage continued engagement.
 - Introduce a referral programme that rewards Champions for bringing new customers. This can help the business acquire new customers through its most loyal customer base.
 
-2. **Loyal Customers** - Value Maximization
-3. 
+2. **Loyal Customers** - Value Maximization & reactivation
+- **Recommended action:** Multi-tier loyalty rewards and personalized category cross-selling.
+- Loyal Customers generate the highest total revenue among all segments. Their high historical spending makes them valuable to the company.
+- However, their average recency of 265 days is concerning. Despite their historical loyalty, they may be becoming inactive.
+- Multi-tier rewards encourage continued purchases, while category cross-selling encourages customers to explore additional product categories.
+- Prioritize reactivation messaging alongside loyalty rewards because their high recency suggests a potential retention problem.
+
+3. **Potential Loyalist:** - Growth and Nurturing
+- **Recommended action:** Post-purchase cross-sell emails and time-sensitive incentives for the third purchase.
+- Potential Loyalists have recently purchased but have not established a consistent buying habit. The objective is to develop a purchasing habit.
+- Post-purchase cross-sell emails suggests complementary products, encouraging engagement opportunities while an incentive encourages another transaction.
+- Use product recommendations based on the customer's previous purchases rather than generic promotional emails.
+   
+4. **New Customers:** - Activation
+- **Recommended Action:** 5-part onboarding welcome email series, introduction to brand values and first-order follow-up.
+- Their average frequency is only one order, meaning they have not yet demonstrated repeat purchasing behaviour. The onboarding sequence can build familiarity with the brand and establish trust.
+-A possible 5-part sequence could be:
+
+| Email | Content |	Objective |
+| --- | --- | --- |
+| 1 | Welcome and brand introduction |	Build awareness |
+| 2 |	Brand story and values | Establish trust |
+| 3 |	Product recommendations |	Encourage exploration |
+| 4 |	Customer reviews and testimonials |	Build confidence |
+| 5 |	Personalized second-purchase offer | Drive conversion |
+
+- Track email engagement and website activity to personalize the onboarding journey. Avoid sending all five emails if a customer has already made a second purchase.
+
+5. **At Risk:** - Win-Back
+- **Recommended action:** Personalized "We miss you" campaigns with progressive discounts (10% to 20%).
+- At Risk customers have previously demonstrated purchasing activity but have not purchased recently. Their average monetary value is relatively high compared with Potential Loyalists and New Customers.
+- Therefore, recovering these customers could help the business regain previously established revenue. Discounts provide an incentive to return, but discounts should be used carefully to avoid reducing profitability.
+
+6. **Needs Attention:** - Re-engagement
+- **Recommended action:** Informational Content, Price-drop alerts and customer surveys.
+- These customers have relatively low purchase frequency and have not purchased recently. Instead of immediately offering discounts, the business should first understand why they stopped purchasing.
+- Educational content can help customers understand product benefits, while price-drop alerts can encourage them to revisit products they previously considered. Customer surveys can identify possible reasons for inactivity, such as pricing, product availability or dissatisfaction.
+- Measure Email CTR to know how many people click links in marketing emails. Measure how many return to website within 30 days.
+- Measure purchase conversion metric to whether website visits eventually lead to transactions.
+
+7. **Lost:** - Sunset and Cleanse
+- **Recommended action:** Final reactivation email and suppression of unengaged accounts after 30 days.
+- Lost customers have the highest average recency at 495 days. These customers have been inactive for a considerable period. Continuously sending marketing emails to customers who do not engage can waste marketing resources and potentially damage email deliverability.
+- A final reactivation campaign followed by suppression of persistently unengaged customers is a reasonable approach.
+- Do not automatically suppress every customer after 30 days. These customers have already been inactive for approximately 495 days, so use a final win-back campaign and suppress those who remain unresponsive.
+- Differentiate marketing suppression from deleting customer records or removing legally required transactional communications.
 
 | Segment | Strategic Priority | Recommended CRM Action | Primary Success Metric |
 | :--- | :--- | :--- | :--- |
