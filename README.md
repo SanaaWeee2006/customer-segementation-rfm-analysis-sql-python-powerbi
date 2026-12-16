@@ -158,6 +158,7 @@ The proposed CRM action plan is designed to address the different purchasing beh
 - Champions are the company's most engaged customers. These customers already demonstrate strong purchasing behaviour. Therefore, the objective should be to retain them rather than rely heavily on discounts.
 - VIP benefits and exclusive product previews create a feeling of recognition and encourage continued engagement.
 - Introduce a referral programme that rewards Champions for bringing new customers. This can help the business acquire new customers through its most loyal customer base.
+- Measure repeat purchase rate and measure whether their AOV increases over 90-day period.
 
 2. **Loyal Customers** - Value Maximization & reactivation
 - **Recommended action:** Multi-tier loyalty rewards and personalized category cross-selling.
@@ -165,6 +166,7 @@ The proposed CRM action plan is designed to address the different purchasing beh
 - However, their average recency of 265 days is concerning. Despite their historical loyalty, they may be becoming inactive.
 - Multi-tier rewards encourage continued purchases, while category cross-selling encourages customers to explore additional product categories.
 - Prioritize reactivation messaging alongside loyalty rewards because their high recency suggests a potential retention problem.
+- Measure CLV and whether customers begin purchasing from additional product categories.
 
 3. **Potential Loyalist:** - Growth and Nurturing
 - **Recommended action:** Post-purchase cross-sell emails and time-sensitive incentives for the third purchase.
@@ -209,7 +211,7 @@ The proposed CRM action plan is designed to address the different purchasing beh
 | Segment | Strategic Priority | Recommended CRM Action | Primary Success Metric |
 | :--- | :--- | :--- | :--- |
 | **Champions** | High Retention | VIP perks, exclusive preview access to new product lines, priority customer support | Repeat purchase rate & 90-day AOV |
-| **Loyal Customers** | Value Maximization | Multi-tier loyalty rewards, personalized category cross-sell recommendations | Customer Lifetime Value (CLV) & category expansion |
+| **Loyal Customers** | Value Maximization & Reactivation | Multi-tier loyalty rewards, personalized category cross-sell recommendations | Customer Lifetime Value (CLV) & category expansion |
 | **Potential Loyalists** | Growth / Nurturing | Post-purchase cross-sell emails, time-sensitive incentive for 3rd purchase | Conversion rate to 3rd order within 60 days |
 | **New Customers** | Activation | 5-part onboarding welcome drip series, brand ethos intro, first-order follow-up | Second purchase rate within 30 days |
 | **At Risk** | Win-Back | Personalized "We miss you" campaign with progressive discounts (10% $\rightarrow$ 20%) | Reactivation rate (purchase within 45 days) |
