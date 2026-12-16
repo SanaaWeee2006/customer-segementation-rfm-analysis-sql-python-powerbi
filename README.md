@@ -45,10 +45,8 @@ RFM Customer Segmentation/
 │   ├── 04_data_cleaning.sql                               
 │   └── 05_aggregate_table.sql
 ├── Power BI/                                
-│   ├── customer_segmentation_rfm_dashboard.pbix              
-│   ├── 1_screenshots.png                 
-│   ├── 2_screenshots.png                                                      
-│   └── 3_screenshots.png
+│   ├── customer_segmentation_rfm_dashboard.pbix                                               
+│   └── data_model.png
 ├── Outputs/                                
 │   ├── customer_segments.csv               
 │   ├── segment_summary.csv
