@@ -174,8 +174,8 @@ The proposed CRM action plan is designed to address the different purchasing beh
    
 4. **New Customers:** - Activation
 - **Recommended Action:** 5-part onboarding welcome email series, introduction to brand values and first-order follow-up.
-- Their average frequency is only one order, meaning they have not yet demonstrated repeat purchasing behaviour. The onboarding sequence can build familiarity with the brand and establish trust.
--A possible 5-part sequence could be:
+- Their average frequency is only one order, meaning they have not yet demonstrated repeat purchasing behaviour. The onboarding sequence can build familiarity with the brand and establish trust.  
+- A possible 5-part sequence could be:
 
 | Email | Content |	Objective |
 | --- | --- | --- |
