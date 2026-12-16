@@ -140,11 +140,10 @@ Champions are currently the healthiest segment because they purchase frequently 
 
 - **Chi-Square Test of Independence:** Examined whether initial customer acquisition channel impacts ultimate segment placement.
   - Chi-square (χ²) test: p-value = 2.044 × 10⁻⁶ (Statistically Significant at α = 0.01)
-    
-## Channel Findings
-- **Organic Search & Email** bring over 57% of Champions customers.
-- **Organic Search & Paid_social** drive the highest customer acquisition. 
-- **Paid Social** exhibits higher drop-off rates, disproportionately populating **Needs Attention** and **Lost** customers.
+- Channel Findings
+   - **Organic Search & Email** bring over 57% of Champions customers.
+   - **Organic Search & Paid_social** drive the highest customer acquisition. 
+   - **Paid Social** exhibits higher drop-off rates, disproportionately populating **Needs Attention** and **Lost** customers.
 
 ![Acuisition Channel](Outputs/segment_by_channel.png)
 
