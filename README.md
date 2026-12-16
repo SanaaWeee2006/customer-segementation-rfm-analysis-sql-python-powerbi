@@ -103,7 +103,7 @@ Customers were classified into 7 distinct behavioral cohorts:
 | **Potential Loyalists** | 282 | 13.77% | $80,758.56 | 4.30% | $174.80 | 36 days | 1.6 orders | $286.37 | 47 days |
 | **Needs Attention** | 328 | 16.02% | $78,471.89 | 4.17% | $216.17 | 206 days | 1.1 orders | $239.24 | 66.0 days |
 | **Lost** | 267 | 13.04% | $75,584.37 | 4.02% | $199.95 | 495 days | 1.4 orders | $283.08 | 37.0 days |
-| **At Risk** | 143 | 6.98% | $71,83.12 | 3.81% | $224.009 | 220 days | 2.2 orders | $501.28 | 63.0 days |
+| **At Risk** | 143 | 6.98% | $71,683.12 | 3.81% | $224.01 | 220 days | 2.2 orders | $501.28 | 63.0 days |
 | **New Customers** | 139 | 6.79% | $26,300.3 | 1.40% | $189.21 | 35 days | 1.0 order | $189.21 | N/A
 
 [Customer Segment Summary](Outputs/segment_summary.csv)
@@ -113,9 +113,9 @@ Customers were classified into 7 distinct behavioral cohorts:
 | ![Segment Distribution](Outputs/segment_distribution.png) | ![Revenue Share](Outputs/revenue_share.png) |
 
 ### 💡 Key Findings
-1. Champions and Loyal Customers are **43.33%** of customers driving **82.27%** of all revenue. Retaining this core group is important.
+1. Champions and Loyal Customers are **43.38%** of customers driving **82.27%** of all revenue. Retaining this core group is important.
 2. Potential Loyalists have ordered recently **(avg. 36 days)** and exhibit strong initial basket sizes ($174 AOV). Converting them to a 3rd purchase represents the increasing ROI opportunity.
-3. Lost Customers have not transacted in an average of **495 days (~1.4 years)**. Rather than continuosly meassaging these customers, these accounts should be tested with one final re-activation discount and then suppressed.
+3. Lost Customers have not transacted in an average of **495 days (~1.4 years)**. Rather than continuosly messaging these customers, these accounts should be tested with one final re-activation discount and then suppressed.
 
 ---
 
@@ -127,13 +127,13 @@ Customers were classified into 7 distinct behavioral cohorts:
 ## Channel Findings
 - **Organic Search & Email** bring over 57% of Champions customers.
 - **Organic Search & Paid_social** drive the highest customer acquisition. 
-- **Paid Social** exhibits higher drop-off rates, disproportionately populating **Needs 
+- **Paid Social** exhibits higher drop-off rates, disproportionately populating **Needs Attention** and **Lost** customers.
 
 ![Acuisition Channel](Outputs/segment_by_channel.png)
 
 ---
 
-## CRM Action Recemmendations
+## CRM Action Recommendations
 
 | Segment | Strategic Priority | Recommended CRM Action | Primary Success Metric |
 | :--- | :--- | :--- | :--- |
