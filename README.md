@@ -96,7 +96,7 @@ rfm['f_score'] = pd.qcut(rfm['frequency'].rank(method='first'), 5, labels=[1, 2,
 
 Customers were classified into 7 distinct behavioral cohorts:
 
-| Segment | Customer Count | % Total Customers | Total Revenue | % Revenue Share | Avg Order Value | Avg Recency | Avg Frequency | Avg Monetary | Median Cycle |
+| Segment | Customer Count | % Total Customers | Total Revenue | % Revenue Share | Avg Order Value | Avg Recency | Avg Frequency | Avg Monetary | Median Days Between Orders |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Loyal Customers** | 537 | 26.2% | $883,333.69| 47.04% | $235.61 | 265 days | 7.0 orders | $1644.94 | 40.5 days |
 | **Champions** | 351 | 17.1% | $661,308.73 | 35.22% | $217.17 | 31 days | 8.7 orders | $1884.07 | 41.0 days |
