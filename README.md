@@ -73,7 +73,7 @@ RFM Customer Segmentation/
 
 ## Data Preparation
 
-1. **Filtered Qualified Orders:** Prepared aggregated table with orders which are completed. Filtered out orders which are pending or cancelled (Completed (8,456 orders)).
+1. **Filtered Qualified Orders:** Prepared aggregated table with orders which are completed. Filtered out orders which are pending or cancelled (Completed (8,456 orders)) in SQL Server.
 
 ```text
 Line Net Revenue = (Quantity × Unit Price) - Discount Amount
@@ -90,6 +90,8 @@ rfm['f_score'] = pd.qcut(rfm['frequency'].rank(method='first'), 5, labels=[1, 2,
 - **Recency (R):** Lower days → Higher score (5 = most recent).
 - **Frequency (F):** Higher orders → Higher score (5 = most frequent).
 - **Monetary (M):** Higher spend → Higher score (5 = highest spend).
+
+
 
 
 ## 📊 Customer Segments 
