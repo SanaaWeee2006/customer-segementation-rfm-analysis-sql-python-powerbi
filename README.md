@@ -94,7 +94,7 @@ rfm['f_score'] = pd.qcut(rfm['frequency'].rank(method='first'), 5, labels=[1, 2,
 
 
 
-## 📊 Customer Segments 
+## Customer Segments 
 
 Customers were classified into 7 distinct behavioral cohorts:
 
@@ -115,9 +115,13 @@ Customers were classified into 7 distinct behavioral cohorts:
 | ![Segment Distribution](Outputs/segment_distribution.png) | ![Revenue Share](Outputs/revenue_share.png) |
 
 ### 💡 Key Findings
-1. Champions and Loyal Customers are **43.38%** of customers driving **82.27%** of all revenue. Retaining this core group is important.
-2. Potential Loyalists have ordered recently **(avg. 36 days)** and exhibit strong initial basket sizes ($174 AOV). Converting them to a 3rd purchase represents the increasing ROI opportunity.
-3. Lost Customers have not transacted in an average of **495 days (~1.4 years)**. Rather than continuosly messaging these customers, these accounts should be tested with one final re-activation discount and then suppressed.
+1. **Revenue is concentrated among Loyal Customers and Champions:** These two segments account for approximately 43.3% of customers but generate more than 82% of total revenue.
+2. **Loyal Customers need re-engagement:** Their average recency is 265 days, which is relatively high despite their strong historical purchasing behaviour.
+3. **Champions are the strongest customer segment:** They have the highest average frequency (8.7 orders), highest average monetary value ($1,884.07), and lowest average recency (31 days) among the established customer segments.
+4. **There is a significant customer retention challenge:** Needs Attention, Lost and At Risk together represent 36.04% of customers.
+5. **Potential Loyalists offer a growth opportunity:** These customers have purchased recently but need incentives to increase their purchase frequency.
+
+Champions are currently the healthiest segment because they purchase frequently and recently. Loyal Customers generate the highest total revenue but have a concerning average recency of 265 days.
 
 ---
 
