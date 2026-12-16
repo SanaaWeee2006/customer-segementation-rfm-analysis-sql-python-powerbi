@@ -91,8 +91,17 @@ rfm['f_score'] = pd.qcut(rfm['frequency'].rank(method='first'), 5, labels=[1, 2,
 - **Frequency (F):** Higher orders → Higher score (5 = most frequent).
 - **Monetary (M):** Higher spend → Higher score (5 = highest spend).
 
+## RFM Scoring Logic
 
-
+| Segment | Logic | Description |
+|:---|:---|:---|
+| **Champions** | $(R \geq 4)$ and $(F \geq 4)$ | Bought recently, buy frequently, and generate top revenue. |
+| **Loyal Customers** | $(F \geq 4 \text{ and } R < 4)$ or $(F \geq 3 \text{ and } R \geq 3 \text{ and } M \geq 4)$ | Steady repeat buyers with strong historical engagement. |
+| **Potential Loyalists** | $R \geq 4$ and $F \in \{2,3\}$ | Recent buyers with multiple purchases; prime candidates for loyalty. |
+| **New Customers** | $R \geq 4$ and $F = 1$ | First-time buyers acquired recently who require onboarding. |
+| **At Risk** | $R \in \{2,3\}$ and $F \geq 3$ | Former repeat buyers who have not purchased recently. |
+| **Needs Attention** | $R \in \{2,3\}$ and $F \in \{1,2\}$ | Low frequency and drifting recency; slipping engagement. |
+| **Lost** | $R = 1$ | Haven't purchased in a very long time; inactive accounts. |
 
 ## Customer Segments 
 
