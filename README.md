@@ -80,7 +80,9 @@ Line Net Revenue = (Quantity × Unit Price) - Discount Amount
 Order Total      = Σ(Line Net Spend) + Shipping Fee
 ```
 
-2. **RFM Scoring with Deterministic Tie-Breaking:** Standard quantile binning (`pd.qcut`) breaks down when many customers share identical purchase frequencies (e.g., 1 or 2 purchases). We resolved this by applying rank-based ordering prior to binning:
+2. Developed python pipeline for rfm analysis, crm plans, and data visualization scripts. Build `main.py` to execute the pipeline.
+   
+3. **RFM Scoring with Deterministic Tie-Breaking:** Standard quantile binning (`pd.qcut`) breaks down when many customers share identical purchase frequencies (e.g., 1 or 2 purchases). We resolved this by applying rank-based ordering prior to binning:
 
 ```python
 # Frequency Quintile Scoring with Tie Handling
