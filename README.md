@@ -151,6 +151,17 @@ Champions are currently the healthiest segment because they purchase frequently 
 
 ## CRM Action Recommendations
 
+The proposed CRM action plan is designed to address the different purchasing behaviours of all seven customer segments.
+
+1. **Champions** – High Retention
+- **Recommended action:** VIP perks, exclusive previews of new product lines and priority customer support.
+- Champions are the company's most engaged customers. These customers already demonstrate strong purchasing behaviour. Therefore, the objective should be to retain them rather than rely heavily on discounts.
+- VIP benefits and exclusive product previews create a feeling of recognition and encourage continued engagement.
+- Introduce a referral programme that rewards Champions for bringing new customers. This can help the business acquire new customers through its most loyal customer base.
+
+2. **Loyal Customers** - Value Maximization
+3. 
+
 | Segment | Strategic Priority | Recommended CRM Action | Primary Success Metric |
 | :--- | :--- | :--- | :--- |
 | **Champions** | High Retention | VIP perks, exclusive preview access to new product lines, priority customer support | Repeat purchase rate & 90-day AOV |
